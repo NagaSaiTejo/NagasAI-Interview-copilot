@@ -1,0 +1,46 @@
+{
+  "name": "nagasai",
+  "productName": "NagasAI",
+  "version": "1.0.3",
+  "description": "AI Interview Copilot - Real-time, invisible interview assistance",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "concurrently -k \"vite\" \"wait-on http://localhost:5173 && npx electron .\"",
+    "build:renderer": "vite build",
+    "build": "npm run build:renderer && electron-builder",
+    "start": "npx electron ."
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "electron-store": "^8.2.0",
+    "koffi": "^2.8.0",
+    "mammoth": "^1.8.0",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "electron": "^33.4.0",
+    "electron-builder": "^25.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^6.0.0",
+    "wait-on": "^8.0.1"
+  },
+  "build": {
+    "appId": "com.nagasai.app",
+    "productName": "NagasAI",
+    "win": {
+      "target": "nsis",
+      "executableName": "pmodule"
+    },
+    "files": [
+      "dist/renderer/**",
+      "electron/**",
+      "node_modules/**"
+    ],
+    "directories": {
+      "output": "release"
+    }
+  }
+}

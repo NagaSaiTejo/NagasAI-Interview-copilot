@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+
+# Build and release artifacts
+dist/
+release/
+out/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data / local app state
+*.pid
+*.seed
+*.pid.lock
+*.tmp
+tmp/
+temp/
+
+# Env and local config secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Generic secret and key material
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.keystore
+*.asc
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Coverage and test caches
+coverage/
+.nyc_output/
+
+# Vite cache
+.vite/
+
+# Keep lockfile tracked for reproducible installs
+!package-lock.json
